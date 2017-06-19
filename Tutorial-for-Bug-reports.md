@@ -1,1 +1,1 @@
-[Tutorial](https://gyazo.com/bfb08a48311501939eab6a2d55907b81)
+[Tutorial](https://gyazo.com/bbff70a169c9c2698e623cf0ae2a8b15)
