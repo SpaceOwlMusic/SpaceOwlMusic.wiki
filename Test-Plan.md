@@ -46,7 +46,7 @@ The purpose of the given Test Plan is the testing description of a website of Pr
 
 1.2 Background
 
-SpaceOwlMusic - is the website which gives us the opportunity to listen to music, download mp3 tracks, chat with your friends, create different playlists, and set the desired level of access for your playlists. Registered users would have more opportunities, than not registered.
+SpaceOwlMusic - is a platform (social network) for listening and sharing music.Users could upload the music of different formats by themselves, then listen to music and share it. User can create a profile inside a service, indicate information about him/herself, save the static link for his page(profile); user can chat (send messages) with another users; user can upload the music to his own storage; user can listen to his own music; user can categorize his music, create the playlists.
 
 1.3. Scope
 
