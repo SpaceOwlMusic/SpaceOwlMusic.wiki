@@ -1,6 +1,6 @@
 **Test Plan**
 
-*Application Space Owl Music*
+*Website Space Owl Music*
 
 Version: 1.1
 
@@ -38,7 +38,7 @@ Table of Contents
 
 **Test Plan**
 
-1. Introduction
+**1. Introduction**
 
 1.1 Purpose
 
@@ -46,7 +46,7 @@ The purpose of the given Test Plan is the testing description of a website of Pr
 
 1.2 Background
 
-SpaceOwlMusic - is a platform (social network) for listening and sharing music. Users could upload the music of different formats by themselves, then listen to music and share it. User can create a profile inside a service, indicate information about him/herself, save the static link for his page(profile); user can chat (send messages) with another users; user can upload the music to his own storage; user can listen to his own music; user can categorize his music, create the playlists.
+*SpaceOwlMusic* - is a platform (social network) for listening and sharing music. Users could upload the music of different formats by themselves, then listen to music and share it. User can create a profile inside a service, indicate information about him/herself, save the static link for his page(profile); user can chat (send messages) with another users; user can upload the music to his own storage; user can listen to his own music; user can categorize his music, create the playlists.
 
 1.3. Scope
 
@@ -60,96 +60,103 @@ documented bugs in a bag tracking system.
 
 The testing will be manual with the help of ad-hoc method testing of a Black Box.
 
-2. Requirements for testing
+**2. Requirements for testing**
 
-SpaceOwlMusic is to be a website, which gives us opportunity for listening and sharing music. Users could upload the music of different formats by themselves, then listen to music and share it. User can create a profile inside a service, indicate information about him/herself, save the static link for his page(profile); user can chat (send messages) with another users; user can upload the music to his own storage; user can listen to his own music; user can categorize his music, create the playlists.
+*SpaceOwlMusic* is to be a website, which gives us opportunity for listening and sharing music. Users could upload the music of different formats by themselves, then listen to music and share it. User can create a profile inside a service, indicate information about him/herself, save the static link for his page(profile); user can chat (send messages) with another users; user can upload the music to his own storage; user can listen to his own music; user can categorize his music, create the playlists.
 
-3. Test Strategy
+**3. Test Strategy**
 
 As a result of the first testing cycle with the functional tests take place, there will be some corrections and additions made and put into the Test Plan. The first cycle will give the definite understanding about the system stability and will help to define the necessary test suite  which will be executed shortly. Such method will give the opportunity to get detailed report about the product and will attract the attention towards weak spots.
 
 The client(stakeholder) will be given all daily reports about the testing process, bugs found, propositions about the improvements should be made. All the bugs found will be added to the bug tracker for further corrections and fixes. While testing the website and Android application, ad-hoc type of software testing will be implemented in view of strict specification absence.
 
-There are five stages of testing are planned:
+*There are five stages of testing are planned:*
 
-    the first stage - analysis, Test Plan creation, partial fulfillment of some functional test;
-    the second stage will be devoted to the detailed fulfillment of functional tests uncovering and describing the bugs;
-    the third stage - cross browser testing with uncovering and description the defects(bugs);
-    the fourth stage is fixed bugs check and Regression testing fulfillment;
-    the fifth stage lies in User Interface (UI) testing with uncovering and description the bugs.
+*1st stage* - analysis, Test Plan creation, partial fulfillment of some functional test;
+
+*2d stage* will be devoted to the detailed fulfillment of functional tests uncovering and describing the bugs;
+    
+*3d stage* - cross browser testing with uncovering and description the defects(bugs);
+    
+*4th stage* is fixed bugs check and Regression testing fulfillment;
+    
+*5th stage* lies in User Interface (UI) testing with uncovering and description the bugs.
+
 
 Such kind of testing system allows fulfilling detailed testing, fixing bugs and preventing defects on early stages.
 
-OS:
+*OS:*
 
-    Windows 8.1
-    Linux (Ubuntu 14.04)
+Windows 8.1
+    
+Linux (Ubuntu 14.04)
 
-Browsers:
+*Browsers:*
 
-    Google Chrome 58.0
+Google Chrome 58.0
 
-    FireFox(latest)
+FireFox(latest)
 
-    Opera 44.0
+Opera 44.0
 
-    Safari
+Safari
 
-    Internet Explorer 
+Internet Explorer 
 
 
 Security and Load tests are not held in view of the lack of time.
 
-3.1 Testing types
+*3.1 Testing types*
 
-3.1.1 Functional Testing
+3.1.1 FUNCTIONAL TESTING
 
 Purpose:
 Functional errors detection via functional test fulfillment.
 
+**Mandatory functionality**
+
 Process description:
 
-Registration/Logging in:
+*Sign up/Sign in:*
 
-    Registration of a new user
-    New user's logging in
-    Anonymous user(?not registered)
-    Password recovery
-    User's profile edition
-        Upload the user's photo
-        Edit some personal information
-        Limit (hide) your profile from another users
-
-Profile:
+1.Registration of a new user
+2.New user's logging in
+3.Anonymous user(not registered)
 
 
-Feedback:
+*Profile:*
 
-    Work under correct data filling
+User's profile edition
+1.Upload the user's photo
+2.Edit some personal information
+3.Save the static link for user's profile
 
-Search:
 
-    tracks' search
-        by singers' name
-        by song's name
-        by albums name
-        search in both languages Russian and English(?)
-    friends' search
-    playlists' search
+*Chat with another users:*
 
-Tracks:
+1.Send a message to another user
 
-    download/upload tracks
-    adding tracks to users' music list
-    add tracks to a new playlist
-    rename the track
-    moving tracks from one playlist to another
-    hide some tracks, playlists from another users(from all users, or which aren't in your friends' circle in app)
+*Music:*
+Upload the music:
 
-Captcha:
+1.Upload any mp3 track to "My music"
+2.Upload any mp3 track to "Playlist"
 
-    Renewal
-    Validation check
+
+Playlist:
+1.Create a playlist
+2.Upload the background picture of a playlist
+3.Delete a playlist
+
+
+Listen to music:
+1.User could listen to music on a main page of the website, like "Top songs"
+2.User could listen to music from "My music"
+3.User could listen to music from the created Playlists 
+
+
+
+
 
 
 3.1.2 Cross Browser Testing
