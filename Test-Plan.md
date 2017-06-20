@@ -42,7 +42,7 @@ Table of Contents
 
 1.1 Purpose
 
-The purpose of the given Test Plan is the testing description of a website of Project "Sound Cloud" (address of a website). The document helps to get a better understanding about the scheduled work of a testing project.
+The purpose of the given Test Plan is the testing description of a website of Project "SpaceOwlMusic" (address of a website). The document helps to get a better understanding about the scheduled work of a testing project.
 
 1.2 Background
 
@@ -55,12 +55,13 @@ The goal of testing the website is the thorough verification of all the features
 The final results of the testing process will be the following documents:
 
 the report about the testing results;
+
 documented bugs in a bag tracking system.
 
 The testing will be manual with the help of ad-hoc method testing of a Black Box.
 
 2. Requirements for testing
-SpaceOwlMusic is to be a website and Android app which give the opportunity to listen to music, download mp3 tracks, chat with your friends, create different playlists, and set the desired level of access for your playlists, tracks or profile(account).
+SpaceOwlMusic is to be a website, which gives the opportunity to listen to music, download/upload mp3 tracks, chat with your friends, create different playlists, and set the desired level of access for your playlists.
 
 3. Test Strategy
 
