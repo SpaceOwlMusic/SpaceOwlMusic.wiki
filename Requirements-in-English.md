@@ -30,7 +30,7 @@ users can choose access level for their music, playlists, personal page;
 
 users can share their music (send it to the other user via messages);
 
-???users can bind (link)their profile to another users' services;
+users can bind (link)their profile to another users' services;
 
 user must not update the page with messages to see the message from his friend;
 
