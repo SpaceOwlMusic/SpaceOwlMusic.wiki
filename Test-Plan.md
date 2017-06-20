@@ -46,7 +46,7 @@ The purpose of the given Test Plan is the testing description of a website of Pr
 
 1.2 Background
 
-Sound Cloud - is the website which gives us the opportunity to listen to music, download mp3 tracks, chat with your friends, creating different playlists, create different playlists, and set the desired level of access for your playlists, tracks or profile(account). Registered users would have more opportunities, than not registered.
+SpaceOwlMusic - is the website which gives us the opportunity to listen to music, download mp3 tracks, chat with your friends, create different playlists, and set the desired level of access for your playlists. Registered users would have more opportunities, than not registered.
 
 1.3. Scope
 
@@ -54,13 +54,13 @@ The goal of testing the website is the thorough verification of all the features
 
 The final results of the testing process will be the following documents:
 
-- the report about the testing results;
-- documented bugs in a bag tracking system.
+the report about the testing results;
+documented bugs in a bag tracking system.
 
 The testing will be manual with the help of ad-hoc method testing of a Black Box.
 
 2. Requirements for testing
-Sound Cloud is to be a website and Android app which give the opportunity to listen to music, download mp3 tracks, chat with your friends, create different playlists, and set the desired level of access for your playlists, tracks or profile(account).
+SpaceOwlMusic is to be a website and Android app which give the opportunity to listen to music, download mp3 tracks, chat with your friends, create different playlists, and set the desired level of access for your playlists, tracks or profile(account).
 
 3. Test Strategy
 
