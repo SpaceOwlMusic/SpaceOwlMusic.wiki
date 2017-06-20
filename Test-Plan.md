@@ -36,6 +36,8 @@ Table of Contents
 
 5.1 Conclusion
 
+5.2 Approvals
+
 **Test Plan**
 
 **1. Introduction**
@@ -235,8 +237,22 @@ To check the changes which were made in the website in order to make sure that t
 Goal:
 To check the accordance of product's design with the specification model set.
 
+
 Process Description:
 
-    Registration form
-    Mail to a user (notifications for registration, new messages etc)
-    Website pages
+1)Registration form;
+
+2)Mail to a user (notifications for registration, new messages etc);
+
+3)Website pages.
+
+
+4. Scheduled Work
+
+5. Final Results
+
+5.1 Conclusion
+
+5.2 Approvals
+
+ANDREY SILCHUK 20.06.2017
