@@ -46,7 +46,7 @@ The purpose of the given Test Plan is the testing description of a website of Pr
 
 1.2 Background
 
-SpaceOwlMusic - is a platform (social network) for listening and sharing music.Users could upload the music of different formats by themselves, then listen to music and share it. User can create a profile inside a service, indicate information about him/herself, save the static link for his page(profile); user can chat (send messages) with another users; user can upload the music to his own storage; user can listen to his own music; user can categorize his music, create the playlists.
+SpaceOwlMusic - is a platform (social network) for listening and sharing music. Users could upload the music of different formats by themselves, then listen to music and share it. User can create a profile inside a service, indicate information about him/herself, save the static link for his page(profile); user can chat (send messages) with another users; user can upload the music to his own storage; user can listen to his own music; user can categorize his music, create the playlists.
 
 1.3. Scope
 
@@ -61,7 +61,8 @@ documented bugs in a bag tracking system.
 The testing will be manual with the help of ad-hoc method testing of a Black Box.
 
 2. Requirements for testing
-SpaceOwlMusic is to be a website, which gives the opportunity to listen to music, download/upload mp3 tracks, chat with your friends, create different playlists, and set the desired level of access for your playlists.
+
+SpaceOwlMusic is to be a website, which gives us opportunity for listening and sharing music. Users could upload the music of different formats by themselves, then listen to music and share it. User can create a profile inside a service, indicate information about him/herself, save the static link for his page(profile); user can chat (send messages) with another users; user can upload the music to his own storage; user can listen to his own music; user can categorize his music, create the playlists.
 
 3. Test Strategy
 
