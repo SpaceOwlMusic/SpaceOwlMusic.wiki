@@ -251,7 +251,14 @@ Process Description:
 
 4. Scheduled Work
 
+Test process begins: 12.06
+Test process ends: 21.06
+QA Engineer: Gevorgyan Lilit
+
 5. Final Results
+
+Created bug reports, test cases, check list, Test Plan.
+Most Tests done successfully. 
 
 5.1 Conclusion
 
