@@ -122,14 +122,16 @@ Functional errors detection via functional test fulfillment.
 
 Process description:
 
-*Sign up/Sign in:*
+*Sign up/Sign in/Sign out:*
 
 
 1.Registration of a new user
 
 2.New user's logging in
 
-3.Anonymous user(not registered)
+3.A user can Log out
+
+4.Anonymous user(not registered)
 
 
 *Profile:*
